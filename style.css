@@ -1,0 +1,145 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #08140f;
+    color: white;
+}
+
+header {
+    background: #123d2c;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #9be66f;
+}
+
+header p {
+    color: #d7eadf;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9be66f;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+h2 {
+    color: #9be66f;
+    margin-top: 35px;
+}
+
+.jogo {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background: #10251c;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #244a35;
+}
+
+.jogo img {
+    width: 130px;
+    height: 175px;
+    object-fit: cover;
+    border: 2px solid #9be66f;
+    border-radius: 5px;
+}
+
+.jogo h3 {
+    color: #9be66f;
+}
+
+.jogo p {
+    color: #c9dbd2;
+}
+
+.modo {
+    background: #10251c;
+    padding: 15px;
+    margin: 12px 0;
+    border-left: 4px solid #9be66f;
+    border-radius: 5px;
+}
+
+.modo h3 {
+    color: #9be66f;
+}
+
+.modo p {
+    color: #c9dbd2;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #10251c;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #31523c;
+    text-align: left;
+}
+
+th {
+    background: #19432e;
+    color: #9be66f;
+}
+
+footer {
+    background: #040b08;
+    text-align: center;
+    padding: 20px;
+    color: #9aa99f;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .jogo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .jogo img {
+        width: 140px;
+        height: 185px;
+        align-self: center;
+    }
+}
